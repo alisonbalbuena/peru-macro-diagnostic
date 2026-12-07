@@ -1,2 +1,4 @@
 # peru-macro-diagnostic
 Peru macroeconomic diagnostic: stability, informality, and a fintech credit policy. R code and figures built from World Bank and IMF data.
+
+On paper, Peru's economy looks great: inflation is low and government debt is only about 30% of GDP. In reality, it's doing the bare minimum. Growth has slowed from an average of 6.7% (2010 to 2013) to just 2.4% (2022 to 2025), and about 70% of workers are informal with little access to bank credit. The main problem is not unemployment but the quality of jobs and access to credit. I argue that a strong policy response is to let small business owners share their digital wallet history with lenders, so their sales history can count as a credit history. The biggest tradeoff is cybersecurity, but with strong data protection and responsible lending rules, this policy could help turn stability into growth for the people who need it most.
